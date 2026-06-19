@@ -21,3 +21,4 @@ export const suggestedPrompts = [
   "How can I reduce food waste?",
   "Tell me about my weekly impact",
 ];
+// good enough
