@@ -74,7 +74,7 @@ export default function Home() {
   return (
     <div className="flex flex-col h-screen max-w-2xl mx-auto bg-gradient-to-b from-green-50 to-white">
       {/* Header */}
-      <header className="flex items-center gap-3 px-5 py-4 border-b border-green-200 bg-white/80 backdrop-blur-sm">
+      <header className="flex items-center gap-2 px-5 py-4 border-b border-green-200 bg-white/80 backdrop-blur-sm">
         <div className="w-10 h-10 bg-green-600 rounded-full flex items-center justify-center text-white text-lg font-bold">
           ♻️
         </div>
